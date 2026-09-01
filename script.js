@@ -22,14 +22,7 @@ document.getElementById('clear').addEventListener('click', () => {
 });
 
 
-document.querySelectorAll('[data-op]').forEach(btn => {
-    btn.addEventListener('click' , () => {
-        previous = current;
-        operator = btn.dataset.op;
-        current = "0";
 
-    });
-});
 
 document.getElementById('equals').addEventListener('click' , () => {
   if (operator === null || previous === null) return;
